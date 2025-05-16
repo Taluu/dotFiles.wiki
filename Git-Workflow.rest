@@ -58,7 +58,7 @@ Summary
 -------
 So, with a graph which should be better to understand all this stuff, we should have the following :
 
-.. image:: http://data.baptiste.xn--clavi-fsa.net/graph-git-flow.png
+![graph-git-flow](https://github.com/user-attachments/assets/e09aa087-cfa1-4bfd-9cb2-79d21f62d52a)
 
 the blue nodes are the ``main-branch`` commits, the cyan nodes the ``hotfix-x.y`` commits, the green ones the ``critical-fix`` commits, and the pink and orange ones the ``non-critical`` commits (features, refacto, bugs...). The first commit on the ``main-branch`` is the same first commit on the ``hotfix-x.y``. 
 
